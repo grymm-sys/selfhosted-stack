@@ -1,0 +1,9 @@
+[Unit]
+Description=Restic backup of the self-hosted stack
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+# Change this path to where you cloned the repository
+ExecStart=/opt/selfhosted-stack/backup.sh

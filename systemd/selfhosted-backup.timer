@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily restic backup of the self-hosted stack
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
